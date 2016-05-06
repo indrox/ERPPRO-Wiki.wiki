@@ -19,5 +19,7 @@ _*Par pārējiem statusiem skatīt šeit; //TODO:Link_
   7. Ja pārbaude veiksmiga- Statuss = "Agora rēķins"
   8. Notiek pārdošanas pasūtījuma grāmatošana pret "piegādāt tūlīt" daudzumu un rēķina datums tiek ņemts no pārdošanas pas. lauka "Grāmatošanas datums" (InvoiceDate_W) - Ja nav aizpildīts, tad no importētā rēķina (ESalesOrderInvoice) lauka 
 rēķina datums (InvoiceDate), taču, ja arī tāds nav- programma izmet kļūdu un grāmatošanas process tiek apturēts.
+
+![Pēc importa process](https://github.com/indrox/ERPPRO-Wiki/blob/master/Salesinvoice_postImportProcess.png)
+
   9. Ja rēķins veiksmīgi iegrāmatots un pārdošanas pasūtījumā nav nevienas rindas, kur būtu atlicis "piegādāt tūlīt" daudzums, tad tiek izpildīta Pārdošanas pasūtījuma statusa maiņa uz pabeigts (Funkcijas->Statuss- Pabeigts). Process noslēdz visas rindas, kur palikuši kādi daudzumi kā "pasūtīts" un nomaina statusu uz Pabeigts (Complete) (SPIDSalesOrderStatus::Invoiced)
-![Pec importa process](https://github.com/indrox/ERPPRO-Wiki/blob/master/Salesinvoice_postImportProcess.png)
