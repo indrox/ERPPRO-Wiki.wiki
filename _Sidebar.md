@@ -1,2 +1,0 @@
-##[Vispārējā informācija](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-imports#visp%C4%81r%C4%93j%C4%81-inform%C4%81cija)
-##[Lietotāja instrukcija](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-imports#lietot%C4%81ju-instrukcija)
