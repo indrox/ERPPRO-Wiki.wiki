@@ -1,4 +1,4 @@
-# Vispārējais apraksts
+# Vispārējā informācija
 ## Kopējais (periodiskais) process:
 No menu: **Debitori->Periodiskās darbības->Agora failu imports**
 1. Tiek savākts failu saraksts no Agora failu apmaiņas iestatījumu "in" mapēm;
