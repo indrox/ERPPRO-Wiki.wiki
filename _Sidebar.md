@@ -1,0 +1,2 @@
+## Vispārējā informācija
+## Lieotāja instrukcija
