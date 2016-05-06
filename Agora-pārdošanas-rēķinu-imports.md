@@ -4,12 +4,12 @@ Faila struktūra saskaņota ar Agoru un Amber.
 
 ## Pārdošanas rēķinu importa process pa soļiem:
 1. Kopējais agora failu imports (TODO:Link) importē rēķina XML failu;
-Ja dokumenta tips ir rekins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvoice un ESalesOrderInvoiceLines;
-*par parejiem dokumenta tipiem skatit seit (Kopejais agora failu imports) //TODO: Link
-2. Ja imports veiksmigs fails tiek parvietots uz Agora failu importa iestatijumos (TODO:Link) attiecigajam formatam atbilstoso inArchive (arhiva mapi);
-3. Ja imports neizdevas, tad fails tiek parvietots uz inError(kludaino failu) mapi;
-4. Kad importetais rekins saglabats tiek apstradats attiecigais pardosanas pasutijums (skat shemu):
-  1. Tiek uzstaditi piegadat tulit daudzumi pec <AmountInvoiced> rekina lauka;
+Ja dokumenta tips ir rēķins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvoice un ESalesOrderInvoiceLines;
+*par parējiem dokumenta tipiem skatīt šeit (Kopejais agora failu imports) //TODO: Link
+2. Ja imports veiksmīgs fails tiek pārvietots uz Agora failu importa iestatījumos (TODO:Link) attiecīgajam formātam atbilstošo inArchive (arhīva mapi);
+3. Ja imports neizdevās, tad fails tiek pārvietots uz inError(kļūdaino failu) mapi;
+4. Kad importētais rēķins saglabāts tiek apstrādats attiecīgais pārdošanas pasūtījums (skat. shēmu zemāk):
+  1. Tiek uzstādīti "piegādāt tūlīt" daudzumi pēc <AmountInvoiced> rēķina lauka;
   2. Tiek veikta Agora pardosanas rekinu importa daudzumu parbaude; //TODO:Link
   3. Ja parbaude neveiksmiga (atgriez false) - Tiek mainits pardosas pasutijuma statuss (SPISalesOrderStatuss) //TODO:Link
 uz Kluda agora rekina (Error in agora invoice) *Par parejiem statusiem skatit seit //TODO:Link
