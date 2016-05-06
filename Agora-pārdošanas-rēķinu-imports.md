@@ -3,7 +3,7 @@ Tiek importēti XML faili, failu struktūra atvasināta no Telema e-dokumentu st
 Faila struktūra saskaņota ar Agoru un Amber.
 
 ## Pārdošanas rēķinu importa process pa soļiem:
-1. Kopējais agora failu imports (TODO:Link) importē rēķina XML failu;
+1. [Kopējais agora failu imports](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-failu-imports) importē rēķina XML failu;
 Ja dokumenta tips ir rēķins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvoice un ESalesOrderInvoiceLines;
 <br>_*par parējiem dokumenta tipiem skatīt šeit (Kopejais agora failu imports) //TODO: Link_
 2. Ja imports veiksmīgs fails tiek pārvietots uz Agora failu importa iestatījumos (TODO:Link) attiecīgajam formātam atbilstošo inArchive (arhīva mapi);
