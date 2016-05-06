@@ -1,0 +1,1 @@
+# Vispārējā informācija
