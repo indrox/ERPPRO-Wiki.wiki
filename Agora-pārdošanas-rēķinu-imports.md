@@ -9,8 +9,8 @@ Ja dokumenta tips ir rekins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvo
 2. Ja imports veiksmigs fails tiek parvietots uz Agora failu importa iestatijumos (TODO:Link) attiecigajam formatam atbilstoso inArchive (arhiva mapi);
 3. Ja imports neizdevas, tad fails tiek parvietots uz inError(kludaino failu) mapi;
 4. Kad importetais rekins saglabats tiek apstradats attiecigais pardosanas pasutijums (skat shemu):
-⋅⋅1. Tiek uzstaditi piegadat tulit daudzumi pec <AmountInvoiced> rekina lauka;
-4.2. Tiek veikta Agora pardosanas rekinu importa daudzumu parbaude; //TODO:Link
+  1. Tiek uzstaditi piegadat tulit daudzumi pec <AmountInvoiced> rekina lauka;
+  2. Tiek veikta Agora pardosanas rekinu importa daudzumu parbaude; //TODO:Link
 4.2. Ja parbaude neveiksmiga (atgriez false) - Tiek mainits pardosas pasutijuma statuss (SPISalesOrderStatuss) //TODO:Link
 uz Kluda agora rekina (Error in agora invoice) *Par parejiem statusiem skatit seit //TODO:Link
 4.3. Ja daudzumi ir ok (parbaude atgriez true) Tiek veikta pardosanas pasutijumu daudzumu rezervacija (//TODO:Link) pret 'piegadat tulit' daudzumiem;
