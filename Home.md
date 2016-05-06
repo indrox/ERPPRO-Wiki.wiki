@@ -1,1 +1,1 @@
-Welcome to the ERPPRO-Wiki wiki!
+Welcome to the ERPPRO-Wiki!
