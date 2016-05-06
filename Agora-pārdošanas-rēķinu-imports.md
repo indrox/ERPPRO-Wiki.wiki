@@ -11,12 +11,12 @@ Ja dokumenta tips ir rekins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvo
 4. Kad importetais rekins saglabats tiek apstradats attiecigais pardosanas pasutijums (skat shemu):
   1. Tiek uzstaditi piegadat tulit daudzumi pec <AmountInvoiced> rekina lauka;
   2. Tiek veikta Agora pardosanas rekinu importa daudzumu parbaude; //TODO:Link
-4.2. Ja parbaude neveiksmiga (atgriez false) - Tiek mainits pardosas pasutijuma statuss (SPISalesOrderStatuss) //TODO:Link
+  3. Ja parbaude neveiksmiga (atgriez false) - Tiek mainits pardosas pasutijuma statuss (SPISalesOrderStatuss) //TODO:Link
 uz Kluda agora rekina (Error in agora invoice) *Par parejiem statusiem skatit seit //TODO:Link
-4.3. Ja daudzumi ir ok (parbaude atgriez true) Tiek veikta pardosanas pasutijumu daudzumu rezervacija (//TODO:Link) pret 'piegadat tulit' daudzumiem;
-4.4. Tiek veikta Agora pardosanas rekinu importa kopsummu parbaude //TODO: Link
-4.5. Ja parbaude neveiksmiga- Statuss = Kluda agora rekina
-4.6. Ja parbaude veiksmiga- Statuss = Agora rekins
-4.7. Notiek pardosanas pasutijuma gramatosana pret 
+  4. Ja daudzumi ir ok (parbaude atgriez true) Tiek veikta pardosanas pasutijumu daudzumu rezervacija (//TODO:Link) pret 'piegadat tulit' daudzumiem;
+  5. Tiek veikta Agora pardosanas rekinu importa kopsummu parbaude //TODO: Link
+  6. Ja parbaude neveiksmiga- Statuss = Kluda agora rekina
+  7. Ja parbaude veiksmiga- Statuss = Agora rekins
+  8. Notiek pardosanas pasutijuma gramatosana pret 
 ![Pec importa process](https://github.com/indrox/ERPPRO-Wiki/blob/master/Salesinvoice_postImportProcess.png)
 
