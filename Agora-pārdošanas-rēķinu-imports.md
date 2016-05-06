@@ -11,8 +11,7 @@ Ja dokumenta tips* ir rēķins, tad XML saturs 'iekrīt' tabulās - ESalesOrderI
 4. Kad importētais rēķins saglabāts tiek apstrādats attiecīgais pārdošanas pasūtījums (skat. shēmu zemāk):
   1. Tiek uzstādīti "piegādāt tūlīt" daudzumi pēc rēķina lauka "Nosūtītais daudzums" (QtyDespatched) (XML: AmountInvoiced);
   2. Tiek veikta Agora pārdošanas rēķinu importa [daudzumu pārbaude](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-importa-daudzumu-p%C4%81rbaude);
-  3. Ja pārbaude neveiksmīga (atgriež false) - Tiek mainīts pārdošanas pasūtījuma statuss (SPISalesOrderStatuss) //TODO:Link uz "Kļūda agora rēķinā" ("Error in agora invoice") 
-_*Par pārējiem statusiem skatīt šeit; //TODO:Link_
+  3. Ja pārbaude neveiksmīga (atgriež false) - Tiek mainīts [pārdošanas pasūtījuma statuss](https://github.com/indrox/ERPPRO-Wiki/wiki/SPI-P%C4%81rdo%C5%A1anas-pas%C5%ABt%C4%ABjuma-statuss-(SPISalesOrderStatus)) (SPISalesOrderStatuss) uz "Kļūda agora rēķinā" ("Error in agora invoice") 
   4. Ja daudzumi ir ok (pārbaude atgriež true) Tiek veikta pārdošanas pasūtījuma daudzumu rezervācija (//TODO:Link) pret "piegādāt tūlīt" daudzumiem;
   5. Tiek veikta Agora pārdošanas rēķinu importa kopsummu pārbaude //TODO: Link
   6. Ja pārbaude neveiksmīga- Statuss = "Kļūda agora rēķinā"
