@@ -12,7 +12,7 @@ Ja [dokumenta tips](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-importa-dok
   2. Tiek veikta Agora pārdošanas rēķinu importa [daudzumu pārbaude](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-importa-daudzumu-p%C4%81rbaude);
   3. Ja pārbaude neveiksmīga (atgriež false) - Tiek mainīts [pārdošanas pasūtījuma statuss](https://github.com/indrox/ERPPRO-Wiki/wiki/SPI-P%C4%81rdo%C5%A1anas-pas%C5%ABt%C4%ABjuma-statuss-(SPISalesOrderStatus)) (SPISalesOrderStatus) uz "Kļūda agora rēķinā" ("Error in agora invoice") 
   4. Ja daudzumi ir ok (pārbaude atgriež true) Tiek veikta pārdošanas pasūtījuma daudzumu [rezervācija](https://github.com/indrox/ERPPRO-Wiki/wiki/P%C4%81rdo%C5%A1anas-pas%C5%ABt%C4%ABjuma-daudzumu-rezerv%C4%81cija) pret "piegādāt tūlīt" daudzumiem;
-  5. Tiek veikta Agora pārdošanas rēķinu importa [kopsummu pārbaude](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-importa-kopsummu-p%C4%81rbaude) //TODO: Link
+  5. Tiek veikta Agora pārdošanas rēķinu importa [kopsummu pārbaude](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-p%C4%81rdo%C5%A1anas-r%C4%93%C4%B7inu-importa-kopsummu-p%C4%81rbaude)
   6. Ja pārbaude neveiksmīga- Statuss = "Kļūda agora rēķinā"
   7. Ja pārbaude veiksmiga- Statuss = "Agora rēķins"
   8. Notiek pārdošanas pasūtījuma grāmatošana pret "piegādāt tūlīt" daudzumu un rēķina datums tiek ņemts no pārdošanas pas. lauka "Grāmatošanas datums" (InvoiceDate_W) - Ja nav aizpildīts, tad no importētā rēķina (ESalesOrderInvoice) lauka 
