@@ -23,3 +23,5 @@ rēķina datums (InvoiceDate), taču, ja arī tāds nav- programma izmet kļūdu
 ![Pēc importa process](https://github.com/indrox/ERPPRO-Wiki/blob/master/Salesinvoice_postImportProcess.png)
 
 Ja rēķins veiksmīgi iegrāmatots un pārdošanas pasūtījumā nav nevienas rindas, kur būtu atlicis "piegādāt tūlīt" daudzums, tad tiek izpildīta Pārdošanas pasūtījuma statusa maiņa uz pabeigts (Funkcijas->Statuss- Pabeigts). Process noslēdz visas rindas, kur palikuši kādi daudzumi kā "pasūtīts" un nomaina statusu uz Pabeigts (Complete) (SPIDSalesOrderStatus::Invoiced)
+<br>
+#Lietotāju instrukcija
