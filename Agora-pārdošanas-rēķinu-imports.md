@@ -10,13 +10,13 @@ Ja dokumenta tips ir rēķins, tad XML saturs 'iekrīt' tabulās - ESalesOrderIn
 3. Ja imports neizdevās, tad fails tiek pārvietots uz inError(kļūdaino failu) mapi;
 4. Kad importētais rēķins saglabāts tiek apstrādats attiecīgais pārdošanas pasūtījums (skat. shēmu zemāk):
   1. Tiek uzstādīti "piegādāt tūlīt" daudzumi pēc <AmountInvoiced> rēķina lauka;
-  2. Tiek veikta Agora pardosanas rekinu importa daudzumu parbaude; //TODO:Link
-  3. Ja parbaude neveiksmiga (atgriez false) - Tiek mainits pardosas pasutijuma statuss (SPISalesOrderStatuss) //TODO:Link
-uz Kluda agora rekina (Error in agora invoice) *Par parejiem statusiem skatit seit //TODO:Link
-  4. Ja daudzumi ir ok (parbaude atgriez true) Tiek veikta pardosanas pasutijumu daudzumu rezervacija (//TODO:Link) pret 'piegadat tulit' daudzumiem;
-  5. Tiek veikta Agora pardosanas rekinu importa kopsummu parbaude //TODO: Link
-  6. Ja parbaude neveiksmiga- Statuss = Kluda agora rekina
-  7. Ja parbaude veiksmiga- Statuss = Agora rekins
-  8. Notiek pardosanas pasutijuma gramatosana pret 
+  2. Tiek veikta Agora pārdošanas rēķinu importa daudzumu pārbaude; //TODO:Link
+  3. Ja pārbaude neveiksmīga (atgriež false) - Tiek mainīts pārdošanas pasūtījuma statuss (SPISalesOrderStatuss) //TODO:Link uz "Kļūda agora rēķinā" ("Error in agora invoice") 
+*Par pārējiem statusiem skatīt šeit; //TODO:Link
+  4. Ja daudzumi ir ok (pārbaude atgriež true) Tiek veikta pārdošanas pasūtījuma daudzumu rezervācija (//TODO:Link) pret "piegādāt tūlīt" daudzumiem;
+  5. Tiek veikta Agora pārdošanas rēķinu importa kopsummu pārbaude //TODO: Link
+  6. Ja pārbaude neveiksmīga- Statuss = "Kļūda agora rēķinā"
+  7. Ja pārbaude veiksmiga- Statuss = "Agora rēķins"
+  8. Notiek pārdošanas pasūtījuma grāmatošana pret 
 ![Pec importa process](https://github.com/indrox/ERPPRO-Wiki/blob/master/Salesinvoice_postImportProcess.png)
 
