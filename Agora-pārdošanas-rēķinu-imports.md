@@ -6,7 +6,7 @@ Faila struktūra saskaņota ar Agoru un Amber.
 1. [Kopējais agora failu imports](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-failu-imports) importē rēķina XML failu;
 Ja dokumenta tips ir rēķins, tad XML saturs 'iekrīt' tabulās - ESalesOrderInvoice un ESalesOrderInvoiceLines;
 <br>_*par parējiem dokumenta tipiem skatīt šeit//TODO: Link_
-2. Ja imports veiksmīgs fails tiek pārvietots uz Agora failu importa iestatījumos (TODO:Link) attiecīgajam formātam atbilstošo inArchive (arhīva mapi);
+2. Ja imports veiksmīgs fails tiek pārvietots uz [Agora failu importa iestatījumos](https://github.com/indrox/ERPPRO-Wiki/wiki/Agora-failu-importa-iestat%C4%ABjumi) attiecīgajam formātam atbilstošo inArchive (arhīva mapi);
 3. Ja imports neizdevās, tad fails tiek pārvietots uz inError(kļūdaino failu) mapi;
 4. Kad importētais rēķins saglabāts tiek apstrādats attiecīgais pārdošanas pasūtījums (skat. shēmu zemāk):
   1. Tiek uzstādīti "piegādāt tūlīt" daudzumi pēc <AmountInvoiced> rēķina lauka;
